@@ -1,0 +1,8 @@
+# Documentos internos: se guardan en GitHub, pero no se publican en la web
+BRIEF.md
+DESIGN.md
+PRODUCT.md
+diseno/
+.scrollcraft.json
+.impeccable/
+.taste-skill/

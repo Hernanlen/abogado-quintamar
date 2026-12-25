@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elías Quintamar, abogado de contratos en Puerto Alondra</title>
+<meta name="description" content="Página de prueba. Elías Quintamar lee la letra chica de tu contrato, te la explica y la corrige contigo. Primera consulta de 40 minutos sin costo.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffcf1a">
+<link rel="icon" href="assets/img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/estilos.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header class="cabecera" data-papel="amarillo">
+  <a class="marca-nombre" href="#inicio">Elías Quintamar</a>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#clausulas">Un contrato corregido</a>
+    <a href="#avisos">Qué te pasó</a>
+    <a href="#tarifas">Tarifas</a>
+    <a href="#preguntas">Preguntas</a>
+  </nav>
+  <a class="boton boton--chico" href="#reservar" aria-label="Reservar consulta">Reservar<span class="largo">&nbsp;consulta</span></a>
+  <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+</header>
+
+<main id="contenido">
+
+  <!-- Portada y letra chica -->
+  <section class="zoom papel-amarillo" id="inicio" data-papel="amarillo" aria-label="Presentación">
+    <div class="escena">
+      <div class="papel-nuevo" aria-hidden="true"></div>
+      <div class="hoja">
+        <div class="lc lc-a" aria-hidden="true"></div>
+        <h1 class="titular">Leo la letra chica antes de que <span class="fi">f</span>irmes.</h1>
+        <div class="lc lc-b" aria-hidden="true"></div>
+        <div class="presenta">
+          <p>Soy Elías Quintamar, abogado de contratos, trabajo y alquiler en Puerto Alondra. Te explico qué dice tu papel y lo corrijo contigo.</p>
+          <div class="presenta-accion">
+            <a class="boton" href="#reservar">Reservar consulta</a>
+            <p class="presenta-hueco">40 minutos, sin costo.<br><span data-proximo>Lunes a viernes</span></p>
+          </div>
+        </div>
+        <img class="foto-hoja" src="assets/img/edificio.webp" width="880" height="720" alt="" decoding="async">
+        <div class="lc lc-d" aria-hidden="true"></div>
+        <div class="marcas" aria-hidden="true"></div>
+        <div class="nota-hoja" aria-hidden="true">aquí hay<br>trampa</div>
+      </div>
+      <div class="lupa" aria-hidden="true"><div class="lupa-dentro"></div></div>
+      <div class="lectura">
+        <p class="lectura-paso" data-paso="1">Te cobran un año más y nadie tiene que avisarte. <span class="lectura-ref">Cláusula 14 de un alquiler de ejemplo.</span></p>
+        <p class="lectura-paso" data-paso="2">Si quieren renovar, te lo dicen con 30 días y por escrito. <span class="lectura-ref">La misma cláusula, corregida.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Versión sin movimiento de la cláusula 14 -->
+  <section class="fija papel-verde" aria-label="La cláusula 14, corregida">
+    <p>Cláusula 14 de un alquiler de ejemplo. Te cobran un año más y nadie tiene que avisarte:</p>
+    <p class="fija-frase"><del data-tinta="tacha">sin previo aviso</del></p>
+    <p class="fija-nota"><ins>30 días antes, por escrito</ins></p>
+    <p>Corregida: si quieren renovar, te lo dicen con 30 días y por escrito.</p>
+  </section>
+
+  <!-- Contrato -->
+  <section class="bloque papel-blanco" id="clausulas" data-papel="blanco" aria-labelledby="t-clausulas">
+    <div class="ancho">
+      <div class="entrada">
+        <h2 id="t-clausulas">Así queda un contrato después de leerlo juntos</h2>
+        <p>Elige uno y toca cada cláusula. Son ejemplos inventados, con trampas muy comunes.</p>
+      </div>
+      <div class="controles">
+        <div class="pestanas" role="tablist" aria-label="Tipo de contrato">
+          <button role="tab" type="button" id="tab-alquiler" aria-controls="contrato" aria-selected="true" data-contrato="alquiler">Alquiler</button>
+          <button role="tab" type="button" id="tab-trabajo" aria-controls="contrato" aria-selected="false" tabindex="-1" data-contrato="trabajo">Trabajo</button>
+          <button role="tab" type="button" id="tab-socios" aria-controls="contrato" aria-selected="false" tabindex="-1" data-contrato="socios">Socios</button>
+        </div>
+        <button class="limpia" type="button" aria-pressed="false">Ver versión limpia</button>
+      </div>
+      <div class="mesa">
+        <div class="contrato" id="contrato" role="tabpanel" aria-labelledby="tab-alquiler" tabindex="-1"></div>
+        <div class="explica" aria-live="polite"></div>
+        <svg class="guia" aria-hidden="true"><path pathLength="1"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Avisos -->
+  <section class="bloque papel-rosa" id="avisos" data-papel="rosa" aria-labelledby="t-avisos">
+    <div class="ancho">
+      <div class="entrada">
+        <h2 id="t-avisos">¿Qué te pasó?</h2>
+        <p>Busca el aviso que se parece a tu caso. Te digo qué hacer hoy y qué traer a la consulta.</p>
+      </div>
+      <div class="tablon">
+        <div class="avisos" role="group" aria-label="Situaciones"></div>
+        <div class="respuesta" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Áreas -->
+  <section class="bloque papel-celeste areas" id="areas" data-papel="celeste" aria-labelledby="t-areas">
+    <div class="ancho">
+      <h2 id="t-areas">Lo que llevo y lo que no</h2>
+      <ul class="palabras">
+        <li class="p1"><strong>Contratos</strong><div class="area-dato"><img src="assets/img/area-contratos.webp" width="800" height="340" alt="Una pluma estilográfica sobre papel antiguo" loading="lazy" decoding="async"><p>Revisar, corregir o escribir desde cero.</p></div></li>
+        <li class="p2"><strong>Trabajo</strong><div class="area-dato"><img src="assets/img/area-trabajo.webp" width="800" height="340" alt="Dos manos con una grapadora sobre la mesa" loading="lazy" decoding="async"><p>Despidos, horas extra, renuncias y acuerdos de salida.</p></div></li>
+        <li class="p3"><strong>Alquiler</strong><div class="area-dato"><img src="assets/img/area-alquiler.webp" width="800" height="340" alt="La puerta de una casa pintada de rojo y azul" loading="lazy" decoding="async"><p>Depósitos, subidas, reparaciones y desalojos.</p></div></li>
+        <li class="p4"><strong>Sociedades</strong><div class="area-dato"><img src="assets/img/area-sociedades.webp" width="800" height="340" alt="Dos personas echan un pulso con billetes en la mesa" loading="lazy" decoding="async"><p>De dos a cinco socios. Entradas, salidas y deudas.</p></div></li>
+      </ul>
+      <div class="no-llevo">
+        <p><span class="oculto">No llevo: </span><span data-tinta="tacha">Penal</span> <span data-tinta="tacha">Familia</span></p>
+        <p class="mano">esto no lo llevo, pero te digo quién sí</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pasos -->
+  <section class="bloque papel-blanco" id="pasos" data-papel="blanco" aria-labelledby="t-pasos">
+    <div class="ancho pasos">
+      <div class="lado">
+        <h2 id="t-pasos">Qué pasa después de escribirme</h2>
+        <img src="assets/img/lapices.webp" width="900" height="900" alt="Un vaso rojo lleno de lápices de colores" loading="lazy" decoding="async">
+      </div>
+      <ol>
+        <li><h3>El mismo día</h3><p>Te confirmo el horario y te digo qué papeles traer.</p></li>
+        <li><h3>40 minutos juntos</h3><p>Leemos el documento de principio a fin. Sales sabiendo qué dice y qué puedes pedir.</p></li>
+        <li><h3>Entre 2 y 5 días hábiles</h3><p>Si decides seguir, recibes el documento marcado, según cuántas páginas tenga y al precio que ya acordamos.</p></li>
+        <li><h3>Hasta que se firme</h3><p>Negocio los cambios con la otra parte y te mando copia de cada mensaje.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Tarifas -->
+  <section class="bloque papel-lila tarifas" id="tarifas" data-papel="lila" aria-labelledby="t-tarifas">
+    <div class="ancho">
+      <div class="entrada">
+        <h2 id="t-tarifas">Cuánto cuesta</h2>
+        <p>Precio cerrado y por escrito antes de empezar. Montos de ejemplo, en dólares.</p>
+      </div>
+      <dl class="lista-precios">
+        <div><dt>Primera consulta, 40 minutos</dt><dd><span data-tinta="circulo">$0</span></dd></div>
+        <div><dt>Revisar un contrato de hasta 10 páginas</dt><dd>$90</dd></div>
+        <div><dt>Carta de reclamo</dt><dd>$70</dd></div>
+        <div><dt>Negociar los cambios con la otra parte</dt><dd>$160</dd></div>
+        <div><dt>Escribir un contrato desde cero</dt><dd>$240</dd></div>
+        <div><dt>Acuerdo entre socios</dt><dd>$420</dd></div>
+        <div><dt>Despido, con acuerdo o reclamo</dt><dd>15 % de lo que recuperes</dd></div>
+      </dl>
+      <div class="calcula">
+        <label for="paginas">¿Cuántas páginas tiene tu contrato?</label>
+        <div class="calcula-control">
+          <input type="range" id="paginas" min="1" max="60" value="22">
+          <output for="paginas" class="calcula-paginas">22 páginas</output>
+        </div>
+        <p class="calcula-total"><strong>$162</strong> <span>por leerlo entero y devolvértelo marcado en 3 días hábiles.</span></p>
+        <p class="calcula-regla">$90 hasta 10 páginas y $6 por cada página más.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quién -->
+  <section class="quien papel-naranja" id="quien" data-papel="naranja" aria-labelledby="t-quien">
+    <figure>
+      <img src="assets/img/mano.webp" width="1600" height="1066" alt="Una mano escribe con bolígrafo en un cuaderno, impresa en trama de puntos" loading="lazy" decoding="async">
+    </figure>
+    <div class="ancho quien-texto">
+      <h2 id="t-quien">Antes escribía las cláusulas que hoy tacho</h2>
+      <div>
+        <p>Trabajé seis años para una inmobiliaria. Mi tarea era redactar contratos tan largos que nadie terminara de leerlos. Un día una inquilina me pidió que le explicara el suyo y no supe defenderlo.</p>
+        <p>Desde 2018 me siento del otro lado de la mesa. Atiendo solo: quien lee tu contrato es quien contesta tus mensajes.</p>
+        <p class="ficha">Universidad de Puerto Alondra, 2012. Colegio de Abogados de Puerto Alondra, matrícula 4417.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preguntas -->
+  <section class="bloque papel-blanco preguntas" id="preguntas" data-papel="blanco" aria-labelledby="t-preguntas">
+    <div class="ancho">
+      <div class="lado">
+        <h2 id="t-preguntas">Preguntas antes de venir</h2>
+        <img src="assets/img/telefono.webp" width="900" height="900" alt="Un teléfono antiguo de disco" loading="lazy" decoding="async">
+      </div>
+      <div class="faq">
+        <details name="faq" open><summary>Ya firmé. ¿Sirve de algo ir?</summary><p>Muchas veces sí. Hay cláusulas que se pueden renegociar y otras que no valen aunque lleven tu firma. Trae tu copia y lo vemos.</p></details>
+        <details name="faq"><summary>¿La primera consulta me compromete?</summary><p>No. Son 40 minutos sin costo. Si después quieres seguir, te mando un presupuesto y decides con calma.</p></details>
+        <details name="faq"><summary>¿Atiendes por videollamada?</summary><p>Sí, en los mismos horarios. Me mandas el documento antes y lo leemos en pantalla compartida.</p></details>
+        <details name="faq"><summary>¿Y si no llevas mi tipo de caso?</summary><p>Te lo digo en el primer mensaje y te paso el contacto de alguien que sí lo lleva. No cobro por derivarte.</p></details>
+        <details name="faq"><summary>¿Quién ve mis documentos?</summary><p>Solo yo. Los borro seis meses después de cerrar el caso, o antes si me lo pides.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reserva -->
+  <section class="bloque papel-verde reserva" id="reservar" data-papel="verde" aria-labelledby="t-reservar">
+    <div class="ancho">
+      <div class="entrada">
+        <h2 id="t-reservar">Elige día y escribe tu aviso</h2>
+      </div>
+      <div class="reserva-mesa">
+        <form class="formulario" novalidate>
+          <div class="campo">
+            <label for="tema">¿Qué te pasó?</label>
+            <select id="tema" name="tema"></select>
+          </div>
+          <fieldset class="campo">
+            <legend>Día</legend>
+            <div class="dias"></div>
+          </fieldset>
+          <fieldset class="campo">
+            <legend>Hora</legend>
+            <div class="horas"></div>
+          </fieldset>
+          <fieldset class="campo">
+            <legend>¿Dónde?</legend>
+            <div class="opciones">
+              <label><input type="radio" name="lugar" value="en la oficina" checked><span>En la oficina</span></label>
+              <label><input type="radio" name="lugar" value="por videollamada"><span>Por videollamada</span></label>
+            </div>
+          </fieldset>
+          <div class="campo">
+            <label for="nombre">Tu nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="given-name" maxlength="40" aria-describedby="error-nombre">
+            <p class="error" id="error-nombre" hidden>Escribe tu nombre para saber a quién espero.</p>
+          </div>
+          <div class="campo">
+            <label for="detalle">Cuéntame más <span class="opcional">(opcional)</span></label>
+            <textarea id="detalle" name="detalle" rows="3" maxlength="180"></textarea>
+          </div>
+          <button class="boton boton--grande" type="submit">Preparar mi aviso</button>
+        </form>
+
+        <div class="recorte-zona">
+          <article class="recorte" aria-label="Vista previa de tu aviso">
+            <img class="recorte-foto" src="assets/img/avisos/firmar.webp" width="800" height="440" alt="" loading="lazy" decoding="async">
+            <p class="recorte-titulo"></p>
+            <p class="recorte-texto"></p>
+            <p class="recorte-firma mano" aria-hidden="true">nos vemos</p>
+          </article>
+          <div class="listo" role="status" hidden>
+            <p><strong>Tu aviso está listo.</strong> Esta página es de prueba y no envía nada por su cuenta.</p>
+            <div class="listo-acciones">
+              <button class="boton boton--chico" type="button" data-copiar>Copiar mensaje</button>
+              <a class="enlace" data-whatsapp target="_blank" rel="noopener">Abrir en WhatsApp</a>
+            </div>
+          </div>
+          <address>
+            <p>Calle Los Tilos 418, segundo piso, Puerto Alondra</p>
+            <p>Lunes a viernes, de 9:00 a 18:30</p>
+            <p>555 0142, hola@quintamar.example</p>
+          </address>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie papel-tinta" data-papel="tinta">
+  <div class="ancho">
+    <p class="pie-aviso">Esta es la letra chica de esta página: Elías Quintamar no existe. El nombre, la ciudad, los datos de contacto, los contratos y los precios son inventados para una demostración, y nada de lo que dice es asesoría legal.</p>
+    <p class="pie-credito">Fotos con licencia CC0, de StockSnap y <a href="https://commons.wikimedia.org/wiki/File:Pen-writing-notes-studying.jpg">Wikimedia Commons</a>. <a href="assets/img/CREDITOS.txt">Ver autores</a>. Tipografías Archivo y Nothing You Could Do, licencia OFL.</p>
+    <a class="enlace" href="#inicio">Volver arriba</a>
+  </div>
+</footer>
+
+<script src="js/datos.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

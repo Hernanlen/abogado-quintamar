@@ -1,0 +1,72 @@
+﻿Fotos con licencia CC0. Tratamiento propio: trama de puntos a cuatro tintas (mano.webp, a una).
+
+mano.webp
+  Tookapic, "Pen writing notes studying"
+  https://commons.wikimedia.org/wiki/File:Pen-writing-notes-studying.jpg
+
+area-alquiler.webp
+  Samuel Zeller, "House Home"
+  https://stocksnap.io/photo/house-home-RL53N62KXV
+
+area-contratos.webp
+  Vintage RS, "Fountain Pen"
+  https://stocksnap.io/photo/fountain-pen-CJETOU0HKX
+
+area-sociedades.webp
+  Ryan McGuire, "Armwrestling Money"
+  https://stocksnap.io/photo/armwrestling-money-1920568BD3
+
+area-trabajo.webp
+  Matt Moloney, "Office Supplies"
+  https://stocksnap.io/photo/office-supplies-GGCKQRNAYC
+
+avisos/deposito.webp
+  WDnet Studio, "Keys Door"
+  https://stocksnap.io/photo/keys-door-Z1TKDI29FZ
+
+avisos/despido.webp
+  Matt Moloney, "Office Interior"
+  https://stocksnap.io/photo/office-interior-NSQTXCLWQ5
+
+edificio.webp
+  Leeroy, "Boston Street"
+  https://stocksnap.io/photo/boston-street-76A5E16761
+
+avisos/firmar.webp
+  Matt Moloney, "Work Papers"
+  https://stocksnap.io/photo/work-papers-FL8F0JKTMA
+
+lapices.webp
+  Martin Vorel, "Pencils Pens"
+  https://stocksnap.io/photo/pencils-pens-QUDRF9ALH7
+
+avisos/negocio.webp
+  Mike Petrucci, "Shop Store"
+  https://stocksnap.io/photo/shop-store-I93PW8NE0F
+
+avisos/otra.webp
+  Jay Mantri, "Telephones Payphones"
+  https://stocksnap.io/photo/telephones-payphones-125C5C398B
+
+avisos/prestamo.webp
+  Shopify, "Bills Money"
+  https://stocksnap.io/photo/bills-money-11HX337XXR
+
+avisos/sincontrato.webp
+  Burst, "Barista Latte"
+  https://stocksnap.io/photo/barista-latte-DTKOOFPC06
+
+avisos/socio.webp
+  Brodie Vissers, "Room Coffee"
+  https://stocksnap.io/photo/room-coffee-QMCGDXG69J
+
+avisos/subida.webp
+  Matthew Henry, "Building Architecture"
+  https://stocksnap.io/photo/building-architecture-3BOWW4BZHZ
+
+telefono.webp
+  MichaelGaida, "Telephone Vintage"
+  https://stocksnap.io/photo/telephone-vintage-VEQY2MMJYL
+
+icono.svg
+  Dibujo propio.

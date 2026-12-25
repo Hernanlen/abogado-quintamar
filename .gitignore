@@ -1,0 +1,11 @@
+# Capturas y registros de las herramientas de diseño
+.impeccable/
+.taste-skill/
+
+# Vercel
+.vercel/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
